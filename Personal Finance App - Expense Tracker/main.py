@@ -32,7 +32,7 @@ while True:
         print("\nDONE bro. Expense is added successfully")
 
 #2. Veiw all expenses
-    if (choice == 2):
+    elif(choice == 2):
         if (len(expensesList) == 0):
             print("No Expenses Added.")
         else:
@@ -40,19 +40,20 @@ while True:
         count = 1
         for i in expensesList:
             print(f"Kharch no. {count} -> {i["date"]}, {i["category"]},{i["description"]},{i["amount"]}")
+            count += 1
 
 #3View Total Shopping
-    if (choice == 3):
+    elif(choice == 3):
         total = 0
         for i in expensesList:
             total = total  + i["amount"]
         print("\n Total khrcha = ", total)
 
 #4 EXIT
-    if (choice == 4):
+    elif(choice == 4):
         print("Thanks for visiting my app")
         break
-    
-print("INVALID choice, Try again...")
+    else:
+        print("INVALID choice, Try again...")
 
 
